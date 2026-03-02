@@ -1,0 +1,71 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Pokemon GO",
+      "price": 150,
+      "image": "/images/id_pokemongo.jpg"
+    },
+    {
+      "id": "2",
+      "name": "PUBG",
+      "price": 1600,
+      "image": "/images/id_pubg.jpg"
+    },
+    {
+      "id": "3",
+      "name": "ROV",
+      "price": 3190,
+      "image": "/images/id_rov.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Line Rangers",
+      "price": 500,
+      "image": "/images/id_linerangers.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Roblox",
+      "price": 50,
+      "image": "/images/id_roblox.jpg"
+    },
+    {
+      "id": "6",
+      "name": "eFootball™ (PES)",
+      "price": 700,
+      "image": "/images/id_pes.jpg"
+    },
+    {
+      "id": "7",
+      "name": "Mobile Legends",
+      "price": 1250,
+      "image": "/images/id_mobilelegends.jpg"
+    },
+    {
+      "id": "8",
+      "name": "Free Fire",
+      "price": 5500,
+      "image": "/images/id_freefire.jpg"
+    },
+    {
+      "id": "9",
+      "name": "Heartopia",
+      "price": 400,
+      "image": "/images/id_heartopia.jpg"
+    },
+    {
+      "id": "10",
+      "name": "Clash of Clans",
+      "price": 890,
+      "image": "/images/id_clashofclans.jpg"
+    },
+    {
+      "id": "11",
+      "name": "CookieRun: Kingdom",
+      "price": 350,
+      "image": "/images/id_cookierunkingdom.jpg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
